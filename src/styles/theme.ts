@@ -1,0 +1,75 @@
+export const theme = {
+  colors: {
+    primary: '#667eea',
+    primaryDark: '#764ba2',
+    secondary: '#ff6b6b',
+    secondaryDark: '#ff5252',
+    background: '#f5f5f5',
+    surface: '#ffffff',
+    text: '#213547',
+    textSecondary: '#666666',
+    textLight: '#999999',
+    border: '#e0e0e0',
+    borderLight: '#f1f1f1',
+    error: '#c33',
+    errorLight: '#fee',
+    success: '#4caf50',
+    warning: '#ffa500',
+    white: '#ffffff',
+    black: '#000000',
+    gradient: {
+      primary: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+      secondary: 'linear-gradient(135deg, #2c3e50 0%, #34495e 100%)',
+    },
+  },
+  fonts: {
+    primary: `-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif`,
+  },
+  fontSizes: {
+    xs: '0.75rem',
+    sm: '0.875rem',
+    base: '1rem',
+    lg: '1.125rem',
+    xl: '1.25rem',
+    '2xl': '1.5rem',
+    '3xl': '2rem',
+    '4xl': '2.5rem',
+    '5xl': '3rem',
+  },
+  fontWeights: {
+    normal: 400,
+    medium: 500,
+    semibold: 600,
+    bold: 700,
+  },
+  spacing: {
+    xs: '0.25rem',
+    sm: '0.5rem',
+    md: '1rem',
+    lg: '1.5rem',
+    xl: '2rem',
+    '2xl': '3rem',
+    '3xl': '4rem',
+  },
+  borderRadius: {
+    sm: '6px',
+    md: '8px',
+    lg: '12px',
+    full: '9999px',
+  },
+  shadows: {
+    sm: '0 2px 10px rgba(0, 0, 0, 0.1)',
+    md: '0 4px 20px rgba(0, 0, 0, 0.1)',
+    lg: '0 4px 12px rgba(102, 126, 234, 0.4)',
+  },
+  breakpoints: {
+    mobile: '768px',
+    tablet: '968px',
+    desktop: '1200px',
+  },
+};
+
+export type Theme = typeof theme;
+

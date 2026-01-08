@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "types": ["jest", "@testing-library/jest-dom", "node"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "verbatimModuleSyntax": false,
+    "module": "commonjs"
+  },
+  "include": [
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "src/test/setup.ts",
+    "src/styles/styled.d.ts",
+    "src/styles/theme.ts",
+    "jest.config.js"
+  ]
+}
+
