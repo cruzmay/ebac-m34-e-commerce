@@ -1,4 +1,5 @@
-import { useState, FormEvent } from 'react';
+import { useState } from 'react';
+import type { FormEvent } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import type { RootState, AppDispatch } from '../../store';
@@ -42,14 +43,6 @@ const Checkout = () => {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    
-    const payment: PaymentMethod = {
-      type: paymentMethod,
-      cardNumber: paymentMethod.includes('card') ? cardNumber : undefined,
-      cardHolder: paymentMethod.includes('card') ? cardHolder : undefined,
-      expiryDate: paymentMethod.includes('card') ? expiryDate : undefined,
-      cvv: paymentMethod.includes('card') ? cvv : undefined,
-    };
 
     setTimeout(() => {
       dispatch(clearCart());
